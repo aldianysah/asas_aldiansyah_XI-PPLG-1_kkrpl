@@ -1,0 +1,1 @@
+<?php /**PATH C:\laragon\www\asas_udo_xipplg1_kkrp\resources\views/about.blade.php ENDPATH**/ ?>
